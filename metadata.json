@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign AI Workbench",
+  "description": "Sovereign On-Premise Agentic AI Workbench using Open-Weight Multimodal LLMs for Confidential Industrial Work (SIH26117). Zero external network calls, air-gapped architecture, local RAG, multi-agent workflows, code sandbox, and deliverable generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
